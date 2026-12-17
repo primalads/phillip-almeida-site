@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Aulas de Música Online em Português | Phillip Almeida</title>
+<meta name="description" content="Brasileiro morando fora? Aprenda teclado, piano, bateria, guitarra, violão, baixo ou ukulele em português, ao vivo e no seu fuso horário. Aulas online personalizadas com Phillip Almeida, +189 mil seguidores.">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aulas de Música Online em Português | Phillip Almeida">
+<meta property="og:description" content="Aulas ao vivo, em português, no seu horário — de onde você estiver.">
+<meta property="og:image" content="assets/phillip.jpg">
+<meta name="theme-color" content="#0b0f24">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18572439673"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'AW-18572439673');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --lime:#d9f842;
+    --lime-2:#c8ea2a;
+    --navy:#1f2a6e;
+    --ink:#0b0f24;
+    --ink-2:#121735;
+    --line:rgba(255,255,255,.10);
+    --text:#f4f5f8;
+    --muted:#a3a8c3;
+    --display:"Bricolage Grotesque", system-ui, sans-serif;
+    --body:"Manrope", system-ui, sans-serif;
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);background:var(--ink);color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Top bar ---------- */
+  .top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;max-width:1120px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.01em}
+  .mark{width:30px;height:30px;flex:none}
+  .brand .logo{height:34px;width:auto}
+  @media (min-width:900px){.brand .logo{height:40px}}
+  .top-cta{font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;background:var(--lime);color:var(--ink)}
+  .top-cta:hover{background:#e6ff63}
+
+  /* ---------- Hero ---------- */
+  .hero{display:grid;gap:28px;padding:8px 0 40px}
+  .hero-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:1/1;background:var(--lime)}
+  .hero-photo img{width:100%;height:100%;object-fit:cover}
+  .follow-chip{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:10px;background:rgba(11,15,36,.88);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:10px 14px 10px 10px;border-radius:16px}
+  .follow-chip .ig{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#feda75,#fa7e1e 30%,#d62976 60%,#962fbf);display:grid;place-items:center}
+  .follow-chip b{font-family:var(--display);font-size:20px;line-height:1;display:block}
+  .follow-chip small{font-size:12px;color:var(--muted)}
+  .live-chip{position:absolute;right:14px;top:14px;display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--text);font-size:12px;font-weight:700;padding:8px 12px;border-radius:999px;letter-spacing:.02em}
+  .live-chip i{width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 0 rgba(255,77,77,.6);animation:pulse 1.6s infinite}
+  @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(255,77,77,0)}100%{box-shadow:0 0 0 0 rgba(255,77,77,0)}}
+
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--lime);letter-spacing:.04em;text-transform:uppercase;margin-bottom:14px}
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--lime)}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,8.5vw,64px);line-height:.98;letter-spacing:-.03em;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--lime)}
+  h1 .h1-second{display:block;font-size:.52em;font-weight:500;line-height:1.15;letter-spacing:-.02em;color:#cdd1e6;margin-top:12px}
+  .lead{font-size:17px;color:#cdd1e6;margin:18px 0 24px;max-width:520px;text-wrap:pretty}
+  .lead strong{color:var(--text)}
+
+  .geo{display:flex;align-items:center;gap:12px;background:var(--ink-2);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:16px}
+  .geo .clock{font-family:var(--display);font-weight:700;font-size:15px;white-space:nowrap}
+  .geo p{font-size:14px;color:var(--muted);line-height:1.35}
+  .geo p b{color:var(--text);font-weight:600}
+  .geo .flag{font-size:26px;line-height:1}
+
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:18px 20px;border-radius:var(--r);font-weight:700;font-size:17px;transition:transform .15s ease,background .2s ease,box-shadow .2s}
+  .btn:active{transform:scale(.98)}
+  .btn-wa{background:var(--lime);color:var(--ink);box-shadow:0 10px 30px -8px rgba(217,248,66,.55)}
+  .btn-wa:hover{background:#e6ff63;transform:translateY(-2px)}
+  .btn-wa svg{width:22px;height:22px}
+  .micro{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-top:12px;font-size:13px;color:var(--muted)}
+  .micro span::before{content:"✓ ";color:var(--lime);font-weight:700}
+
+  /* ---------- Proof strip ---------- */
+  .proof{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .proof div{padding:22px 10px;text-align:center}
+  .proof div+div{border-left:1px solid var(--line)}
+  .proof b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(24px,6vw,40px);letter-spacing:-.02em;line-height:1}
+  .proof b span{color:var(--lime)}
+  .proof small{display:block;margin-top:6px;font-size:12.5px;color:var(--muted)}
+
+  .flags{overflow:hidden;padding:18px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+  /* vídeo colagem dos alunos */
+  .collage{position:relative;margin-top:22px;border-radius:24px;overflow:hidden;background:var(--ink-2);border:1px solid var(--line);aspect-ratio:2/1}
+  .collage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+  .collage .cap{position:absolute;left:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:rgba(11,15,36,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:8px 12px;border-radius:999px;font-size:12.5px;font-weight:600}
+  .collage .cap i{width:7px;height:7px;border-radius:50%;background:var(--lime)}
+  .collage::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(to top,rgba(11,15,36,.5),transparent 34%)}
+  @media (max-width:760px){.collage{aspect-ratio:3/2;margin-top:18px;border-radius:20px}}
+  .flags-track{display:flex;gap:28px;width:max-content;animation:marquee 32s linear infinite}
+  .flags-track span{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);white-space:nowrap}
+  .flags-track span img{width:26px;height:18px;object-fit:cover;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+  .geo .flag img{width:32px;height:22px;object-fit:cover;border-radius:4px;display:block;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+  @keyframes marquee{to{transform:translateX(-50%)}}
+
+  /* ---------- Sections ---------- */
+  section.block{padding:56px 0 8px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  h2{font-family:var(--display);font-weight:800;font-size:clamp(28px,6vw,44px);line-height:1.02;letter-spacing:-.025em;margin-bottom:24px;text-wrap:balance}
+  h2 em{font-style:normal;color:var(--lime)}
+
+  /* Link-in-bio quick links */
+  .links{display:grid;gap:12px}
+  .link{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--r);background:var(--ink-2);border:1px solid var(--line);transition:border-color .2s,transform .15s}
+  .link:hover{border-color:rgba(217,248,66,.5);transform:translateY(-2px)}
+  .link .ic{width:46px;height:46px;flex:none;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:var(--lime)}
+  .link .ic svg{width:22px;height:22px}
+  .link .tx{flex:1;min-width:0}
+  .link .tx b{display:block;font-size:16px;font-weight:700}
+  .link .tx small{display:block;font-size:13px;color:var(--muted)}
+  .link .go{color:var(--muted);font-size:20px}
+  .link.hot{background:var(--navy);border-color:transparent}
+  .link.hot .ic{background:var(--lime);color:var(--navy)}
+  .tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:3px 7px;border-radius:6px;margin-left:6px;vertical-align:2px}
+  .see-all{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--lime);margin-top:-8px}
+  .see-all span{transition:transform .2s}
+  .see-all:hover span{transform:translateX(4px)}
+
+  /* Instruments */
+  .inst{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .inst a{--bg:var(--ink-2);--art:var(--lime);position:relative;isolation:isolate;aspect-ratio:1/1.12;border-radius:var(--r);padding:16px;display:flex;flex-direction:column;justify-content:space-between;background:var(--bg);border:1px solid var(--line);overflow:hidden;transition:transform .2s ease,border-color .2s}
+  .inst a:hover{transform:translateY(-3px);border-color:rgba(217,248,66,.5)}
+  .inst a:nth-child(1){--bg:var(--lime);--art:var(--navy);color:var(--ink);border:0;grid-column:span 2;aspect-ratio:auto;min-height:200px}
+  .inst a:nth-child(3),.inst a:nth-child(6){--bg:var(--navy);border:0}
+  .inst .n{position:relative;z-index:2;font-size:12px;font-weight:700;opacity:.6}
+  .inst a>div{position:relative;z-index:2}
+  .inst b{font-family:var(--display);font-weight:800;font-size:26px;letter-spacing:-.02em;line-height:1}
+  .inst small{display:block;font-size:13px;opacity:.75;margin-top:4px}
+  /* ilustração estilo "pincel" (lime nos cartões escuros, navy no cartão lime) */
+  .inst .art{position:absolute;z-index:0;pointer-events:none;background:var(--src) right bottom/contain no-repeat;
+    right:var(--r-off,-10%);bottom:var(--b-off,-6%);width:var(--w,78%);height:var(--h,86%);
+    transform:rotate(var(--rot,0deg));transform-origin:80% 90%;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .inst a:hover .art{transform:rotate(calc(var(--rot,0deg) - 4deg)) scale(1.04)}
+  /* leve véu embaixo à esquerda para o texto sempre ler bem */
+  .inst a::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(20deg,var(--bg) 18%,transparent 52%)}
+  .inst .go{position:absolute;z-index:2;top:12px;right:12px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:var(--ink);font-size:16px;font-weight:800;transition:transform .2s}
+  .inst a:nth-child(1) .go{background:var(--ink);color:var(--lime)}
+  .inst a:hover .go{transform:rotate(-45deg)}
+  .inst .teclado{--src:url(assets/inst/teclado-navy.png);--w:72%;--h:96%;--r-off:-6%;--b-off:-14%;--rot:-4deg}
+  .inst .piano{--src:url(assets/inst/piano-lime.png);--w:96%;--h:68%;--r-off:-26%;--b-off:6%}
+  .inst .bateria{--src:url(assets/inst/bateria-lime.png);--w:82%;--h:84%;--r-off:-18%;--b-off:-4%}
+  .inst .guitarra{--src:url(assets/inst/guitarra-lime.png);--w:70%;--h:104%;--r-off:-14%;--b-off:-22%;--rot:8deg}
+  .inst .violao{--src:url(assets/inst/violao-lime.png);--w:60%;--h:104%;--r-off:-6%;--b-off:-20%;--rot:10deg}
+  .inst .baixo{--src:url(assets/inst/baixo-lime.png);--w:62%;--h:106%;--r-off:-14%;--b-off:-26%;--rot:14deg}
+  .inst .ukulele{--src:url(assets/inst/ukulele-lime.png);--w:56%;--h:100%;--r-off:-6%;--b-off:-24%;--rot:-12deg}
+
+  /* Steps */
+  .steps{display:grid;gap:12px;counter-reset:s}
+  .step{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start;padding:18px;border-radius:var(--r);border:1px solid var(--line)}
+  .step::before{counter-increment:s;content:counter(s);width:52px;height:52px;border-radius:14px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:24px;background:var(--ink-2);color:var(--lime);border:1px solid var(--line)}
+  .step b{display:block;font-size:17px;margin-bottom:2px}
+  .step p{font-size:14.5px;color:var(--muted)}
+
+  /* Video */
+  .video{position:relative;display:block;border-radius:24px;overflow:hidden;aspect-ratio:9/12;max-height:560px;background:var(--navy)}
+  .video img{width:100%;height:100%;object-fit:cover;opacity:.55;filter:grayscale(.2)}
+  .video .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px}
+  .video .play i{width:76px;height:76px;border-radius:50%;background:var(--lime);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(217,248,66,.18)}
+  .video .play i svg{width:28px;height:28px;margin-left:4px}
+  .video .play b{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:-.02em}
+  .video .play small{font-size:13px;color:#cdd1e6}
+
+  /* About */
+  .about{display:grid;gap:20px;align-items:center}
+  .about p{color:#cdd1e6;font-size:16px;text-wrap:pretty}
+  .about p+p{margin-top:12px}
+
+  /* FAQ */
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 2px;font-weight:700;font-size:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-family:var(--display);font-size:26px;font-weight:500;color:var(--lime);transition:transform .2s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{padding:0 2px 18px;color:var(--muted);font-size:15px;max-width:640px}
+
+  /* Final CTA */
+  .final{margin:56px 0 0;border-radius:28px;background:var(--lime);color:var(--ink);padding:36px 24px;position:relative;overflow:hidden}
+  .final h2{color:var(--ink);margin-bottom:12px}
+  .final p{font-size:16px;margin-bottom:22px;max-width:460px;opacity:.85}
+  .final .btn{background:var(--ink);color:var(--lime);box-shadow:none;max-width:420px}
+  .final .btn:hover{background:var(--navy)}
+  .final .big-mark{position:absolute;right:-40px;bottom:-40px;width:220px;height:220px;opacity:.12}
+
+  /* Social + footer */
+  .social{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+  .social a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 8px;border-radius:14px;border:1px solid var(--line);font-size:14px;font-weight:600}
+  .social a:hover{border-color:rgba(217,248,66,.5)}
+  .social svg{width:18px;height:18px}
+  footer{padding:36px 0 120px;font-size:12.5px;color:#6c7192;text-align:center}
+  footer a{text-decoration:underline}
+
+  /* Sticky CTA (mobile) */
+  .sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;transform:translateY(140%);transition:transform .3s ease}
+  .sticky.show{transform:none}
+  .sticky .btn{padding:16px;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+
+  /* ---------- Desktop ---------- */
+  @media (min-width:900px){
+    .hero{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;padding:24px 0 56px}
+    .hero-copy{order:-1}
+    .btn-wa.hero-btn{max-width:420px}
+    .micro{justify-content:flex-start}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+    .inst{grid-template-columns:repeat(4,1fr)}
+    .inst a:nth-child(1){aspect-ratio:auto;min-height:0}
+    .inst .teclado{--w:64%;--h:100%;--r-off:-4%;--b-off:-12%}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .step{grid-template-columns:1fr}
+    .about{grid-template-columns:.8fr 1.2fr;gap:48px}
+    .final{padding:56px}
+    .final .big-mark{width:340px;height:340px}
+    .sticky{display:none}
+    footer{padding-bottom:48px}
+  }
+</style>
+</head>
+<body>
+
+<!-- Logo mark (redesenhado a partir da arte do perfil) -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="pmark" viewBox="0 0 100 100">
+    <rect x="30" y="4" width="34" height="50" fill="currentColor"/>
+    <path d="M64 4a25 25 0 0 1 0 50z" fill="currentColor"/>
+    <circle cx="16" cy="70" r="16" fill="currentColor"/>
+    <rect x="16" y="54" width="14" height="16" fill="currentColor"/>
+  </symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.82 14.01c-.25.69-1.43 1.32-1.98 1.37-.5.05-1.13.07-1.83-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.26-.29.57-.36.77-.36h.55c.18 0 .42-.07.65.5.25.58.83 2.01.9 2.16.07.14.12.31.02.5-.09.2-.14.32-.29.49-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.69-.17 1.38Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2.8h10A4.2 4.2 0 0 1 21.2 7v10a4.2 4.2 0 0 1-4.2 4.2H7A4.2 4.2 0 0 1 2.8 17V7A4.2 4.2 0 0 1 7 2.8Z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="yt" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></symbol>
+  <symbol id="fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.6V21h2.9Z"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5v-15ZM4 19.5A1.5 1.5 0 0 0 5.5 21H20v-3"/><path stroke="currentColor" stroke-width="2" d="M9 8h6M9 11.5h4"/></symbol>
+  <symbol id="hand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5V4a1.5 1.5 0 0 1 3 0v7m0-5.5a1.5 1.5 0 0 1 3 0V12m0-4a1.5 1.5 0 0 1 3 0v6a8 8 0 0 1-8 8h-1a7 7 0 0 1-5.6-2.8L3.6 16a1.6 1.6 0 0 1 2.5-2L8 15.5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></symbol>
+  <symbol id="keys" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path stroke="currentColor" stroke-width="1.6" d="M7 5v14M12 5v14M17 5v14"/><path fill="currentColor" d="M5.5 5h3v7h-3zM10.5 5h3v7h-3zM15.5 5h3v7h-3z"/></symbol>
+  <symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M8 3v4M16 3v4M3 10.5h18"/><circle cx="8.5" cy="15" r="1.4" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <a class="brand" href="#" aria-label="Phillip Almeida">
+    <img class="logo" src="assets/logo-phillip-transp.png" alt="Phillip Almeida" width="300" height="66">
+  </a>
+  <a class="top-cta" href="#" data-wa data-event="cta_topo">Começar</a>
+</header>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <section class="hero" data-screen-label="Hero">
+    <div class="hero-photo">
+      <img src="assets/phillip.jpg" alt="Phillip Almeida, professor de música">
+      <div class="live-chip"><i></i>AULAS AO VIVO</div>
+      <a class="follow-chip" href="https://www.instagram.com/aulasphillipalmeida" target="_blank" rel="noopener">
+        <span class="ig"><svg width="18" height="18" style="color:#fff"><use href="#ig"/></svg></span>
+        <span><b>+189 mil</b><small>seguidores no Instagram</small></span>
+      </a>
+    </div>
+
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span>Para brasileiros no mundo todo</div>
+      <h1>Aprenda música de forma <em>descomplicada</em>.<span class="h1-second">Aulas personalizadas e intuitivas.</span></h1>
+      <p class="lead">Aulas online e ao vivo de <strong>teclado, piano, bateria, guitarra, violão, baixo e ukulele</strong>. Personalizadas para o seu ritmo e marcadas no <strong>seu fuso horário</strong>.</p>
+
+      <div class="geo" id="geo">
+        <span class="flag" id="geoFlag"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#d9f842" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 3 2.8 16 0 19M12 2.5c-2.8 3-2.8 16 0 19"/></svg></span>
+        <p id="geoText"><b>Aulas no seu horário.</b> Atendemos alunos em mais de 9 países.</p>
+      </div>
+
+      <a class="btn btn-wa hero-btn" href="#" data-wa data-event="cta_hero">
+        <svg><use href="#wa"/></svg> Comece hoje mesmo!
+      </a>
+      <div class="micro"><span>Do zero ao avançado</span><span>Resposta pelo WhatsApp</span><span>100% online</span></div>
+    </div>
+  </section>
+
+  <!-- PROOF -->
+  <div class="proof">
+    <div><b>189<span>k</span></b><small>seguidores</small></div>
+    <div><b>1000<span>+</span></b><small>alunos</small></div>
+    <div><b>9<span>+</span></b><small>países</small></div>
+  </div>
+  <div class="flags" aria-label="Países com alunos">
+    <div class="flags-track" id="flagsTrack"></div>
+  </div>
+
+  <!-- VÍDEO COLAGEM — alunos ao redor do mundo -->
+  <section class="collage" data-screen-label="Vídeo colagem" aria-label="Alunos de várias partes do mundo tocando">
+    <video id="collageVideo" src="assets/video-colagem.mp4" poster="assets/video-colagem-poster.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+    <span class="cap"><i></i>Alunos em 9 países</span>
+  </section>
+
+  <!-- LINKS (link na bio) -->
+  <section class="block" id="links" data-screen-label="Links">
+    <div class="two">
+      <div>
+        <div class="kicker">Links rápidos</div>
+        <h2>Comece <em>hoje</em> mesmo.</h2>
+        <p style="color:var(--muted);margin:-8px 0 24px;max-width:420px">Materiais para praticar sozinho enquanto a sua aula não chega — e todos os canais em um lugar só.</p>
+        <a class="see-all" href="links-rapidos.html" data-event="ver_materiais">Ver os materiais <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="links">
+        <a class="link hot" href="#" data-wa data-event="link_aula">
+          <span class="ic"><svg><use href="#wa"/></svg></span>
+          <span class="tx"><b>Começar aula particular</b><small>Fale direto comigo no WhatsApp</small></span>
+          <span class="go">→</span>
+        </a>
+        <a class="link" href="#" data-wa data-tipo="eventos" data-event="cta_eventos">
+          <span class="ic"><svg><use href="#cal"/></svg></span>
+          <span class="tx"><b>Ministração em eventos</b><small>Louvor e pregação para igrejas e congressos</small></span>
+          <span class="go">→</span>
+        </a>
+        <a class="link" href="links-rapidos.html#apostila-200" data-event="apostila_200">
+          <span class="ic"><svg><use href="#book"/></svg></span>
+          <span class="tx"><b>Apostila 200 Cifras Simplificadas <span class="tag">Mais vendida</span></b><small>Fáceis, louvores e harpa cristã</small></span>
+          <span class="go">→</span>
+        </a>
+        <a class="link" href="links-rapidos.html#ebook-maos" data-event="ebook_maos">
+          <span class="ic"><svg><use href="#hand"/></svg></span>
+          <span class="tx"><b>Ebook: Destrave suas mãos</b><small>Exercícios de coordenação e independência</small></span>
+          <span class="go">→</span>
+        </a>
+        <a class="link" href="https://www.youtube.com/@AulasPhillipAlmeida" target="_blank" rel="noopener" data-event="youtube">
+          <span class="ic"><svg><use href="#yt"/></svg></span>
+          <span class="tx"><b>Aulas grátis no YouTube</b><small>@AulasPhillipAlmeida</small></span>
+          <span class="go">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUMENTOS -->
+  <section class="block" data-screen-label="Instrumentos">
+    <div class="kicker">Escolha seu instrumento</div>
+    <h2>Um professor, <em>sete</em> instrumentos.</h2>
+    <div class="inst">
+      <a href="#" data-wa data-inst="Teclado" data-event="inst_teclado"><span class="n">01</span><i class="art teclado" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Teclado</b><small>O mais procurado</small></div></a>
+      <a href="#" data-wa data-inst="Piano" data-event="inst_piano"><span class="n">02</span><i class="art piano" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Piano</b><small>Técnica e leitura</small></div></a>
+      <a href="#" data-wa data-inst="Bateria" data-event="inst_bateria"><span class="n">03</span><i class="art bateria" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Bateria</b><small>Groove e coordenação</small></div></a>
+      <a href="#" data-wa data-inst="Guitarra" data-event="inst_guitarra"><span class="n">04</span><i class="art guitarra" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Guitarra</b><small>Riffs, solos e base</small></div></a>
+      <a href="#" data-wa data-inst="Violão" data-event="inst_violao"><span class="n">05</span><i class="art violao" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Violão</b><small>Acordes e ritmo</small></div></a>
+      <a href="#" data-wa data-inst="Baixo" data-event="inst_baixo"><span class="n">06</span><i class="art baixo" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Baixo</b><small>Groove e levada</small></div></a>
+      <a href="#" data-wa data-inst="Ukulele" data-event="inst_ukulele"><span class="n">07</span><i class="art ukulele" aria-hidden="true"></i><span class="go" aria-hidden="true">→</span><div><b>Ukulele</b><small>Fácil para começar</small></div></a>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section class="block" data-screen-label="Como funciona">
+    <div class="kicker">Como funciona</div>
+    <h2>Simples assim.</h2>
+    <div class="steps">
+      <div class="step"><div><b>Me chame no WhatsApp</b><p>Conte seu nível, o instrumento e em que país você mora.</p></div></div>
+      <div class="step"><div><b>Escolha o horário</b><p>Encaixamos a aula no seu fuso — manhã, noite ou fim de semana.</p></div></div>
+      <div class="step"><div><b>Aula ao vivo por vídeo</b><p>Aula individual, em português, com plano feito para você.</p></div></div>
+    </div>
+  </section>
+
+  <!-- VIDEO + SOBRE -->
+  <section class="block" data-screen-label="Sobre">
+    <div class="about">
+      <!-- Troque o href por um Reel/vídeo específico e a imagem por um frame dele -->
+      <a class="video" href="https://www.instagram.com/aulasphillipalmeida" target="_blank" rel="noopener" data-event="video">
+        <img src="assets/phillip.jpg" alt="">
+        <span class="play">
+          <i><svg style="color:var(--ink)"><use href="#play"/></svg></i>
+          <b>Veja como é uma aula</b>
+          <small>Assista no Instagram</small>
+        </span>
+      </a>
+      <div>
+        <div class="kicker">Quem ensina</div>
+        <h2>Oi, eu sou o <em>Phillip</em>.</h2>
+        <p>Ensino música de forma descomplicada para quem sempre quis tocar e nunca achou o método certo. Minhas aulas são personalizadas e intuitivas: você aprende tocando as músicas que gosta desde a primeira semana.</p>
+        <p>Hoje são mais de 1000 alunos espalhados pelo mundo — muitos deles brasileiros que moram fora e querem aprender no próprio idioma, sem barreira e sem horário engessado.</p>
+        <div class="social">
+          <a href="https://www.instagram.com/aulasphillipalmeida" target="_blank" rel="noopener" data-event="instagram"><svg><use href="#ig"/></svg>Instagram</a>
+          <a href="https://www.youtube.com/@AulasPhillipAlmeida" target="_blank" rel="noopener" data-event="youtube_social"><svg><use href="#yt"/></svg>YouTube</a>
+          <a href="https://www.facebook.com/share/19BP8mpHJ9/" target="_blank" rel="noopener" data-event="facebook"><svg><use href="#fb"/></svg>Facebook</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block faq" data-screen-label="FAQ">
+    <div class="kicker">Dúvidas frequentes</div>
+    <h2>Antes de começar.</h2>
+    <details open><summary>Moro fora do Brasil. Funciona para mim?</summary><p>Sim. As aulas são 100% online por videochamada e o horário é combinado de acordo com o seu fuso — Estados Unidos, Europa, Japão ou onde você estiver.</p></details>
+    <details><summary>Preciso saber alguma coisa de música?</summary><p>Não. Atendo do zero absoluto ao avançado. O plano de estudo é montado a partir do seu nível e dos seus objetivos.</p></details>
+    <details><summary>As aulas são em português?</summary><p>Sim, todas as aulas são em português, com a mesma linguagem descomplicada dos vídeos do Instagram.</p></details>
+    <details><summary>Como funciona o pagamento?</summary><p>Aceitamos pagamento internacional. Os valores e as formas de pagamento são passados no WhatsApp, de acordo com o seu país.</p></details>
+    <details><summary>Preciso ter o instrumento em casa?</summary><p>Sim, para praticar entre as aulas. Se ainda não tem, posso te orientar sobre qual comprar antes de começar.</p></details>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" data-screen-label="CTA final">
+    <svg class="big-mark" style="color:var(--ink)"><use href="#pmark"/></svg>
+    <h2>Sua primeira música está mais perto do que parece.</h2>
+    <p>Me mande uma mensagem e vamos encontrar o melhor horário para você.</p>
+    <a class="btn" href="#" data-wa data-event="cta_final"><svg width="22" height="22"><use href="#wa"/></svg> Quero começar</a>
+  </section>
+
+  <footer>
+    © 2026 Phillip Almeida · Aulas de Música<br>
+    <a href="#">Política de Privacidade</a> · contato via <a href="#" data-wa data-event="footer">WhatsApp</a>
+  </footer>
+</main>
+
+<div class="sticky" id="sticky">
+  <a class="btn btn-wa" href="#" data-wa data-event="cta_sticky"><svg><use href="#wa"/></svg> Quero começar</a>
+</div>
+
+<script>
+(function(){
+  const PHONE = "5533999436638";
+
+  // Países com mais brasileiros (alvo da campanha) — fuso → país
+  const COUNTRIES = [
+    {cc:"us", name:"Estados Unidos", tz:/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Detroit|Indiana|Anchorage|Boise|Kentucky)/},
+    {cc:"pt", name:"Portugal", tz:/^(Europe\/Lisbon|Atlantic\/(Azores|Madeira))/},
+    {cc:"gb", name:"Reino Unido", tz:/^Europe\/London/},
+    {cc:"jp", name:"Japão", tz:/^Asia\/Tokyo/},
+    {cc:"it", name:"Itália", tz:/^Europe\/Rome/},
+    {cc:"es", name:"Espanha", tz:/^Europe\/Madrid/},
+    {cc:"de", name:"Alemanha", tz:/^Europe\/Berlin/},
+    {cc:"ca", name:"Canadá", tz:/^America\/(Toronto|Vancouver|Montreal|Edmonton|Winnipeg|Halifax)/},
+    {cc:"fr", name:"França", tz:/^Europe\/Paris/},
+    {cc:"ch", name:"Suíça", tz:/^Europe\/Zurich/},
+    {cc:"ie", name:"Irlanda", tz:/^Europe\/Dublin/},
+    {cc:"nl", name:"Holanda", tz:/^Europe\/Amsterdam/},
+    {cc:"no", name:"Noruega", tz:/^Europe\/Oslo/},
+    {cc:"au", name:"Austrália", tz:/^Australia\//},
+    {cc:"be", name:"Bélgica", tz:/^Europe\/Brussels/},
+  ];
+
+  // Marquee de bandeiras
+  const track = document.getElementById("flagsTrack");
+  // Bandeiras em SVG (emoji de bandeira não aparece no Windows — só as letras)
+  const flagImg = cc => `<img src="assets/flags/${cc}.svg" alt="" width="26" height="18" loading="eager" decoding="async">`;
+  const items = COUNTRIES.map(c=>`<span>${flagImg(c.cc)}${c.name}</span>`).join("");
+  track.innerHTML = items + items;
+
+  // Detecta o país pelo fuso do visitante
+  let tz = ""; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch(e){}
+  const found = COUNTRIES.find(c=>c.tz.test(tz));
+  const isBR = /^America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Manaus|Belem|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Maceio|Araguaina|Santarem|Noronha)/.test(tz);
+  const country = found ? found.name : null;
+
+  function fmt(zone){
+    try { return new Intl.DateTimeFormat("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:zone}).format(new Date()); }
+    catch(e){ return ""; }
+  }
+  const geoFlag = document.getElementById("geoFlag"), geoText = document.getElementById("geoText");
+  function paintGeo(){
+    if (found){
+      geoFlag.innerHTML = flagImg(found.cc);
+      geoText.innerHTML = `<b>Você está em ${found.name}?</b> Agora são ${fmt(tz)} aí e ${fmt("America/Sao_Paulo")} no Brasil — a gente encaixa sua aula no seu horário.`;
+    } else if (!isBR && tz){
+      geoText.innerHTML = `<b>Aulas no seu fuso.</b> Agora são ${fmt(tz)} aí e ${fmt("America/Sao_Paulo")} no Brasil — combinamos o melhor horário para você.`;
+    }
+  }
+  paintGeo(); setInterval(paintGeo, 30000);
+
+  // Todos os atalhos de WhatsApp passam pela página de obrigado
+  // (que mostra a mensagem pronta e abre o WhatsApp quando o usuário toca no botão).
+  function thanksLink(inst, origem, tipo){
+    const p = new URLSearchParams();
+    if (tipo) p.set("tipo", tipo);
+    if (inst) p.set("inst", inst);
+    if (country) p.set("pais", country);
+    if (origem) p.set("origem", origem);
+    // repassa gclid/utm do anúncio, se houver
+    new URLSearchParams(location.search).forEach((v,k)=>{ if(/^(gclid|gbraid|wbraid|utm_)/.test(k)) p.set(k,v); });
+    const q = p.toString();
+    return "obrigado.html" + (q ? "?" + q : "");
+  }
+  document.querySelectorAll("[data-wa]").forEach(a=>{
+    a.href = thanksLink(a.dataset.inst, a.dataset.event, a.dataset.tipo);
+    a.removeAttribute("target");
+  });
+
+  // Conversão do Google Ads — dispara aqui, no clique real do botão de WhatsApp,
+  // e não no carregamento da página de obrigado (deixa a contagem mais precisa).
+  // A navegação espera o envio do evento (com fallback de 600ms) para não perder o registro.
+  document.querySelectorAll("[data-wa]").forEach(a=>{
+    a.addEventListener("click", e=>{
+      if (typeof gtag !== "function") return;
+      const href = a.href;
+      let sent = false;
+      const goOn = ()=>{ if (sent) return; sent = true; location.href = href; };
+      e.preventDefault();
+      gtag("event", "conversion", {
+        send_to: "AW-18572439673/attSCIf6ibgdEPngg5hF",
+        value: 1.0,
+        currency: "BRL",
+        transport_type: "beacon",
+        event_callback: goOn
+      });
+      setTimeout(goOn, 600);
+    });
+  });
+
+  // Conversões Google Ads / GA4 em todos os cliques rastreados
+  document.addEventListener("click", e=>{
+    const a = e.target.closest("[data-event]"); if(!a) return;
+    if (typeof gtag === "function"){
+      gtag("event", a.dataset.event, {country: country || tz});
+    }
+  });
+
+  // Vídeo da colagem: garante autoplay contínuo (sem som) mesmo com economia de dados
+  const vid = document.getElementById("collageVideo");
+  if (vid){
+    vid.muted = true;
+    const tryPlay = () => vid.play().catch(()=>{});
+    tryPlay();
+    document.addEventListener("visibilitychange", ()=>{ if(!document.hidden) tryPlay(); });
+    document.addEventListener("touchstart", tryPlay, {once:true, passive:true});
+    document.addEventListener("click", tryPlay, {once:true});
+    // iOS: se o navegador pausar sozinho, retoma
+    vid.addEventListener("pause", ()=>{ if(!document.hidden) setTimeout(tryPlay, 400); });
+  }
+
+  // CTA fixo no mobile depois do hero
+  const sticky = document.getElementById("sticky");
+  const hero = document.querySelector(".hero-btn");
+  new IntersectionObserver(([en])=>{
+    sticky.classList.toggle("show", !en.isIntersecting && en.boundingClientRect.top < 0);
+  }).observe(hero);
+})();
+</script>
+</body>
+</html>
