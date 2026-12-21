@@ -133,8 +133,10 @@ gtag('config', 'AW-18572439673');
     if (opensHere) {
       event.preventDefault();
       opening = true;
+      let navigated = false;
       const navigate = () => {
-        if (!opening) return;
+        if (!opening || navigated) return;
+        navigated = true;
         clearTimeout(fallback);
         location.assign(go.href);
       };
