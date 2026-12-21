@@ -497,27 +497,6 @@ gtag('config', 'AW-18572439673');
     a.removeAttribute("target");
   });
 
-  // Conversão do Google Ads — dispara aqui, no clique real do botão de WhatsApp,
-  // e não no carregamento da página de obrigado (deixa a contagem mais precisa).
-  // A navegação espera o envio do evento (com fallback de 600ms) para não perder o registro.
-  document.querySelectorAll("[data-wa]").forEach(a=>{
-    a.addEventListener("click", e=>{
-      if (typeof gtag !== "function") return;
-      const href = a.href;
-      let sent = false;
-      const goOn = ()=>{ if (sent) return; sent = true; location.href = href; };
-      e.preventDefault();
-      gtag("event", "conversion", {
-        send_to: "AW-18572439673/attSCIf6ibgdEPngg5hF",
-        value: 1.0,
-        currency: "BRL",
-        transport_type: "beacon",
-        event_callback: goOn
-      });
-      setTimeout(goOn, 600);
-    });
-  });
-
   // Conversões Google Ads / GA4 em todos os cliques rastreados
   document.addEventListener("click", e=>{
     const a = e.target.closest("[data-event]"); if(!a) return;
