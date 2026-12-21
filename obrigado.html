@@ -107,7 +107,44 @@ gtag('config', 'AW-18572439673');
   if (tipo !== "eventos") msg += ".";
   const WA = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
 
-  document.getElementById("go").href = WA;
+  const go = document.getElementById("go");
+  go.href = WA;
+  let opening = false;
+
+  // Mede o clique de saída. O envio da mensagem acontece dentro do WhatsApp.
+  go.addEventListener("click", (event) => {
+    if (event.defaultPrevented || typeof gtag !== "function") return;
+    const opensHere = !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
+    if (opening) {
+      if (opensHere) event.preventDefault();
+      return;
+    }
+
+    const source = q.get("origem") || "";
+    const position = /^(cta_topo|cta_hero|link_aula|cta_eventos|inst_(teclado|piano|bateria|guitarra|violao|baixo|ukulele)|cta_final|footer|cta_sticky|cta_loja_final|footer_loja)$/.test(source)
+      ? source
+      : "obrigado";
+    window.dataLayer.push({event: "whatsapp_click", cta_position: position});
+    const conversion = {
+      send_to: "AW-18572439673/attSCIf6ibgdEPngg5hF",
+      value: 1.0,
+      currency: "BRL"
+    };
+    if (opensHere) {
+      event.preventDefault();
+      opening = true;
+      const navigate = () => {
+        if (!opening) return;
+        clearTimeout(fallback);
+        location.assign(go.href);
+      };
+      const fallback = setTimeout(navigate, 600);
+      conversion.event_callback = navigate;
+    }
+    gtag("event", "conversion", conversion);
+  });
+
+  window.addEventListener("pageshow", () => { opening = false; });
   if (tipo === "eventos"){
     document.getElementById("lead").innerHTML =
       "Sua mensagem sobre <b>ministração em eventos</b> já vai pronta. Toque no botão para abrir a conversa e enviar — aí eu te respondo com as datas disponíveis.";
