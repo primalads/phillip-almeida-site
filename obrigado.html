@@ -93,18 +93,9 @@ gtag('config', 'AW-18572439673');
 
 <script>
 (function(){
-  // Dois números: aulas e ministração em eventos são atendidos por linhas diferentes.
-  const PHONE_AULAS = "5533999436638";
-  const PHONE_EVENTOS = "5533999214148";   // 33 99921-4148
+  const PHONE = "5533999436638";
   const q = new URLSearchParams(location.search);
-  const inst = q.get("inst"), pais = q.get("pais"), tipo = q.get("tipo");
-  const PHONE = tipo === "eventos" ? PHONE_EVENTOS : PHONE_AULAS;
-
-  let msg = "Olá, tudo bem? Gostaria de saber mais sobre as aulas de música";
-  if (tipo === "eventos") msg = "Olá! Gostaria de saber sobre sua disponibilidade para ministrar louvor ou pregar em nosso evento. Como podemos conversar?";
-  if (inst) msg = "Olá, tudo bem? Quero fazer aulas de " + inst.toLowerCase();
-  if (pais && tipo !== "eventos") msg += " — moro em " + pais;
-  if (tipo !== "eventos") msg += ".";
+  const msg = "Olá, tudo bem? Vindo do Google, gostaria de saber mais sobre as aulas de música.";
   const WA = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
 
   const go = document.getElementById("go");
@@ -147,19 +138,6 @@ gtag('config', 'AW-18572439673');
   });
 
   window.addEventListener("pageshow", () => { opening = false; });
-  if (tipo === "eventos"){
-    document.getElementById("lead").innerHTML =
-      "Sua mensagem sobre <b>ministração em eventos</b> já vai pronta. Toque no botão para abrir a conversa e enviar — aí eu te respondo com as datas disponíveis.";
-    const tips = document.querySelector(".tips");
-    if (tips) tips.innerHTML = '<b>Pra agilizar, me conte</b>' +
-      '<div><i>1</i>A cidade e o país do evento</div>' +
-      '<div><i>2</i>A data (ou o período) que você tem em mente</div>' +
-      '<div><i>3</i>O tipo de evento: culto, congresso, conferência ou outro</div>';
-  }
-  const instrument = document.createElement("span");
-  instrument.textContent = (inst || "").toLowerCase();
-  if (inst) document.getElementById("lead").innerHTML =
-    "Sua mensagem sobre aulas de <b>" + instrument.innerHTML + "</b> já vai pronta. Toque no botão para abrir a conversa e enviar — aí eu te respondo pra gente marcar sua aula.";
 })();
 </script>
 </body>
