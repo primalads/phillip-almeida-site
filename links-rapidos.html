@@ -327,13 +327,8 @@ gtag('config', 'AW-18572439673');
 
   // WhatsApp → página de obrigado → conversão → WhatsApp
   const PHONE = "5533999436638";
-  const fromBio = new URLSearchParams(location.search).get("fonte") === "bio_instagram";
-  if (fromBio) {
-    document.querySelectorAll('a[href="index.html"]').forEach(link => { link.href = "bio/"; });
-  }
   function thanksLink(origem){
     const p = new URLSearchParams();
-    if (fromBio) p.set("fonte", "bio_instagram");
     if (origem) p.set("origem", origem);
     new URLSearchParams(location.search).forEach((v,k)=>{ if(/^(gclid|gbraid|wbraid|utm_)/.test(k)) p.set(k,v); });
     const q = p.toString();
