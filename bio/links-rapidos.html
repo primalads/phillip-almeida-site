@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<base href="../">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Materiais: apostila e ebook | Phillip Almeida</title>
+<meta name="description" content="Apostila 200 Cifras Simplificadas e ebook Destrave suas Mãos. Materiais digitais de Phillip Almeida com a mesma linguagem descomplicada das aulas.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Materiais: apostila e ebook | Phillip Almeida">
+<meta property="og:description" content="Apostila de cifras simplificadas e ebook de exercícios para teclado e piano.">
+<meta property="og:image" content="assets/phillip.jpg">
+<meta name="theme-color" content="#0b0f24">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --lime:#d9f842;
+    --navy:#1f2a6e;
+    --ink:#0b0f24;
+    --ink-2:#121735;
+    --line:rgba(255,255,255,.10);
+    --text:#f4f5f8;
+    --muted:#a3a8c3;
+    --soft:#cdd1e6;
+    --display:"Bricolage Grotesque", system-ui, sans-serif;
+    --body:"Manrope", system-ui, sans-serif;
+    --r:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);background:var(--ink);color:var(--text);-webkit-font-smoothing:antialiased;line-height:1.5}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* top bar */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;max-width:1080px;margin:0 auto}
+  .brand img{height:34px;width:auto}
+  @media (min-width:900px){.brand img{height:40px}}
+  .back{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:9px 15px;white-space:nowrap;transition:border-color .2s,color .2s,transform .15s}
+  .back:hover{border-color:rgba(217,248,66,.5);color:var(--text);transform:translateY(-1px)}
+  .back svg{width:14px;height:14px;flex:none}
+
+  /* hero */
+  .hero{padding:18px 0 34px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--lime);letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+  .eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--lime)}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(34px,7.2vw,58px);line-height:.99;letter-spacing:-.03em;text-wrap:balance}
+  h1 em{font-style:normal;color:var(--lime)}
+  .hero p{margin-top:18px;font-size:16.5px;color:var(--soft);max-width:580px;text-wrap:pretty}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13px;color:var(--muted)}
+  .trust span::before{content:"✓ ";color:var(--lime);font-weight:700}
+
+  /* product list */
+  .shop{display:grid;gap:16px;padding-bottom:14px}
+  .item{display:grid;background:var(--ink-2);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+  .cover{position:relative;display:grid;place-items:center;padding:30px 24px;min-height:250px;background:
+    radial-gradient(120% 90% at 75% 0%, rgba(217,248,66,.10), transparent 60%),
+    radial-gradient(90% 80% at 10% 100%, rgba(31,42,110,.85), transparent 70%), #101436}
+  .cover::before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(217,248,66,.16),transparent 68%);filter:blur(6px);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+  /* capa desenhada em CSS/SVG — nítida em qualquer tamanho, sem arquivo de imagem */
+  .cover-frame{position:relative;width:150px;border-radius:4px;overflow:hidden;box-shadow:0 22px 44px -14px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.10);transform:rotate(-1.8deg);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+  .item:hover .cover-frame{transform:rotate(0deg) translateY(-5px);box-shadow:0 30px 56px -16px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.16)}
+  .cover-art{position:relative;container-type:inline-size;overflow:hidden;isolation:isolate}
+
+  /* --- apostila --- */
+  .cover-art.apostila{aspect-ratio:128/230;background:radial-gradient(120% 80% at 20% 0%,#23307a,#1a2463 60%,#151d54)}
+  .cover-art.apostila .t{position:absolute;left:8cqw;right:6cqw;top:7cqw;font-family:var(--display);color:#fff;line-height:.92;letter-spacing:-.02em}
+  .cover-art.apostila .t b{display:block;font-size:13cqw;font-weight:800}
+  .cover-art.apostila .t .lim{display:block;font-size:13cqw;font-weight:800;color:var(--lime)}
+  .cover-art.apostila .t .sm{display:block;font-size:10.4cqw;font-weight:700;margin-top:2.4cqw;line-height:.98}
+  .cover-art.apostila .keys{position:absolute;left:0cqw;top:43%;width:138cqw;height:58cqw;object-fit:cover;object-position:50% 42%;transform:rotate(-16deg);transform-origin:center;filter:drop-shadow(0 5cqw 7cqw rgba(0,0,0,.45))}
+  .cover-art.apostila .prof{position:absolute;left:13cqw;top:79%;font-size:5.4cqw;font-weight:600;color:#fff;transform:rotate(-16deg);white-space:nowrap}
+  .cover-art.apostila .handle{position:absolute;left:8cqw;bottom:4cqw;font-size:4.6cqw;font-weight:500;color:#c6cce4}
+
+  /* --- ebook --- */
+  .cover-art.ebook{aspect-ratio:128/106;background:radial-gradient(100% 80% at 50% 0%,#1e2969,#161f52 65%,#121a47)}
+  .cover-art.ebook .logo{position:absolute;top:4.5%;left:50%;transform:translateX(-50%);width:28cqw;height:auto;opacity:.95;z-index:2}
+  .cover-art.ebook .tt{position:absolute;left:0;right:0;top:12%;text-align:center;font-family:var(--display);font-weight:800;line-height:.8;letter-spacing:-.03em;z-index:2}
+  .cover-art.ebook .tt span{display:block;font-size:16cqw;color:#fff}
+  .cover-art.ebook .tt span.lim{color:var(--lime)}
+  .cover-art.ebook .sub{position:absolute;left:0;right:0;top:63.5%;text-align:center;font-size:4.4cqw;font-weight:700;letter-spacing:.3em;color:#dfe3f2;text-transform:uppercase;z-index:2}
+  .cover-art.ebook .piano{position:absolute;left:-6%;right:-6%;bottom:0;height:25%;background-color:#f6f6f2;
+    background-image:
+      linear-gradient(90deg,transparent 0 10%,#0f1430 10% 18.6%,transparent 18.6% 24.3%,#0f1430 24.3% 32.9%,transparent 32.9% 52.8%,#0f1430 52.8% 61.4%,transparent 61.4% 67.1%,#0f1430 67.1% 75.7%,transparent 75.7% 80.8%,#0f1430 80.8% 89.4%,transparent 89.4% 100%),
+      repeating-linear-gradient(90deg,rgba(15,20,48,.35) 0 1px,transparent 1px calc(100%/14));
+    background-size:50% 62%,100% 100%;
+    background-repeat:repeat-x,repeat-x;
+    background-position:0 bottom,0 0;
+    border-top:1.2cqw solid #0f1430;
+    transform:rotate(-2deg);transform-origin:center bottom}
+  .cover-art.ebook .piano::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(11,15,36,.42),transparent 55%)}
+  .cover-art.ebook .dots{position:absolute;inset:0;background-image:radial-gradient(rgba(217,248,66,.5) 1.4px,transparent 1.5px);background-size:7cqw 7cqw;opacity:.32;mask-image:radial-gradient(circle at 12% 30%,#000,transparent 42%),radial-gradient(circle at 90% 76%,#000,transparent 40%);-webkit-mask-image:radial-gradient(circle at 12% 30%,#000,transparent 42%),radial-gradient(circle at 90% 76%,#000,transparent 40%)}
+  .badge{position:absolute;top:14px;left:14px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:var(--lime);color:var(--ink);padding:6px 10px;border-radius:999px}
+  .info{padding:24px 22px 26px;display:flex;flex-direction:column}
+  .kind{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  h2{font-family:var(--display);font-weight:800;font-size:clamp(23px,4.6vw,30px);line-height:1.05;letter-spacing:-.025em}
+  .sub{margin-top:8px;font-size:15px;color:var(--soft)}
+  ul.bullets{list-style:none;margin-top:18px;display:grid;gap:9px}
+  ul.bullets li{position:relative;padding-left:24px;font-size:14.5px;color:var(--muted);line-height:1.45}
+  ul.bullets li::before{content:"";position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:50%;background:rgba(217,248,66,.14);box-shadow:inset 0 0 0 1px rgba(217,248,66,.45)}
+  ul.bullets li::after{content:"";position:absolute;left:4.5px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--lime)}
+  .buy{margin-top:auto;padding-top:24px}
+  .price{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em;margin-bottom:12px}
+  .price small{display:block;font-family:var(--body);font-weight:500;font-size:12.5px;color:var(--muted);letter-spacing:0;margin-top:2px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:340px;padding:17px 22px;border-radius:16px;font-weight:700;font-size:16px;background:var(--lime);color:var(--ink);box-shadow:0 12px 30px -10px rgba(217,248,66,.6);transition:transform .15s,background .2s}
+  .btn:hover{background:#e6ff63;transform:translateY(-2px)}
+  .btn:active{transform:scale(.985)}
+  .btn svg{width:20px;height:20px}
+  .micro{margin-top:12px;font-size:12.5px;color:var(--muted)}
+  .micro b{color:var(--soft);font-weight:600}
+
+  /* how it works */
+  .how{padding:52px 0 6px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+  .how h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,5.2vw,38px);line-height:1.03;letter-spacing:-.025em;margin-bottom:26px}
+  .steps{display:grid;gap:14px;counter-reset:s}
+  .step{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;padding:20px}
+  .step::before{counter-increment:s;content:counter(s,decimal-leading-zero);display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:rgba(217,248,66,.12);color:var(--lime);font-family:var(--display);font-weight:800;font-size:19px;margin-bottom:14px}
+  .step b{display:block;font-size:16px;margin-bottom:6px}
+  .step p{font-size:14px;color:var(--muted);line-height:1.45}
+
+  /* faq */
+  .faq{padding:52px 0 10px}
+  .faq h2{font-family:var(--display);font-weight:800;font-size:clamp(26px,5.2vw,38px);line-height:1.03;letter-spacing:-.025em;margin-bottom:22px}
+  details{border-bottom:1px solid var(--line);padding:16px 0}
+  summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-size:15.5px;font-weight:600;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--lime);font-size:24px;line-height:1;transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin-top:10px;font-size:14.5px;color:var(--muted);max-width:620px}
+
+  /* final cta */
+  .final{position:relative;overflow:hidden;margin:56px 0 0;padding:38px 24px;border-radius:28px;background:var(--lime);color:var(--ink)}
+  .final h2{font-family:var(--display);font-weight:800;font-size:clamp(25px,5.4vw,38px);line-height:1.02;letter-spacing:-.025em;max-width:600px;text-wrap:balance}
+  .final p{margin-top:12px;font-size:15px;color:#2b3210;max-width:480px}
+  .final .btn{background:var(--ink);color:var(--lime);box-shadow:none;margin-top:22px;max-width:320px}
+  .final .btn:hover{background:var(--navy);transform:translateY(-2px)}
+  .final .mark{position:absolute;right:-24px;bottom:-40px;width:220px;height:220px;opacity:.12;pointer-events:none}
+
+  footer{padding:34px 0 44px;font-size:12.5px;color:#6c7192;line-height:1.7}
+  footer a{text-decoration:underline;text-underline-offset:3px}
+
+  @media (min-width:900px){
+    .hero{padding:26px 0 44px}
+    .shop{gap:20px}
+    .item{grid-template-columns:300px 1fr}
+    .cover{min-height:100%;padding:40px 24px}
+    .cover-frame{width:172px}
+    .info{padding:34px 36px 32px}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .final{padding:56px 52px;margin-top:64px}
+    .final .mark{width:300px;height:300px;right:-30px;bottom:-70px}
+  }
+</style>
+</head>
+<body>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.14c-.24.68-1.42 1.3-1.96 1.35-.54.05-1.05.24-3.53-.73-2.98-1.18-4.85-4.27-5-4.47-.14-.2-1.17-1.57-1.17-3 0-1.42.75-2.12 1.01-2.42.27-.29.58-.37.78-.37h.55c.18 0 .42-.03.64.5.24.58.81 1.99.88 2.13.07.15.12.31.02.51-.1.2-.15.32-.3.5-.14.17-.3.38-.43.51-.14.15-.29.31-.12.6.17.29.75 1.24 1.6 2.01 1.1.98 2.03 1.29 2.32 1.43.29.15.46.12.63-.07.17-.2.73-.85.93-1.14.19-.29.39-.24.65-.15.27.1 1.68.8 1.97.94.29.15.48.22.55.34.07.13.07.75-.17 1.44Z"/></symbol>
+  <symbol id="arrow-left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M15 19 8 12l7-7"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M3 4h2.2l2.4 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.55L21 7H6"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="18" cy="20" r="1.4" fill="currentColor"/></symbol>
+  <symbol id="pmark" viewBox="0 0 100 100"><rect x="18" y="14" width="52" height="52" rx="0" fill="currentColor"/><path d="M44 14h18a26 26 0 0 1 0 52H44z" fill="currentColor"/><rect x="18" y="56" width="24" height="18" rx="9" fill="currentColor"/><rect x="50" y="66" width="26" height="26" rx="13" fill="currentColor"/><rect x="70" y="20" width="20" height="46" rx="10" fill="currentColor"/></symbol>
+</svg>
+
+<header class="top">
+  <a class="brand" href="bio/" aria-label="Phillip Almeida">
+    <img src="assets/logo-phillip-transp.png" alt="Phillip Almeida" width="300" height="66">
+  </a>
+  <a class="back" href="bio/">
+    <svg><use href="#arrow-left"/></svg> Voltar ao site
+  </a>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow"><i></i>Materiais</div>
+    <h1>Estude <em>fora da aula</em>, com o mesmo jeito simples de aprender.</h1>
+    <p>Materiais digitais feitos a partir das aulas e dos vídeos do Instagram — para você praticar no seu ritmo, mesmo nos dias sem aula.</p>
+    <div class="trust">
+      <span>504K seguidores em todas as redes sociais</span>
+      <span>1000+ alunos</span>
+      <span>Compra pela Kiwify</span>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CATÁLOGO — para adicionar um material novo, copie um objeto
+       do array abaixo e preencha. A ordem do array é a ordem da página.
+       price: deixe "" para esconder a linha de preço.
+       ============================================================ -->
+  <section class="shop" id="catalogo" aria-label="Materiais à venda"></section>
+
+  <section class="how">
+    <div class="kicker">Como funciona</div>
+    <h2>Da escolha ao material na sua mão.</h2>
+    <div class="steps">
+      <div class="step"><b>Escolha o material</b><p>Leia o que vem em cada um e clique em comprar.</p></div>
+      <div class="step"><b>Pague pela Kiwify</b><p>A compra é processada pela Kiwify, com nota e suporte da plataforma.</p></div>
+      <div class="step"><b>Receba o acesso</b><p>O material chega no e-mail informado assim que o pagamento é aprovado.</p></div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Antes de comprar.</h2>
+    <details open><summary>Como recebo o material?</summary><p>É digital. Depois da compra aprovada, a Kiwify envia o acesso para o e-mail que você informar no checkout.</p></details>
+    <details><summary>Consigo abrir no celular?</summary><p>Sim — o material abre no celular, no tablet e no computador, e também pode ser impresso se você preferir estudar no papel.</p></details>
+    <details><summary>Nunca toquei nada. Serve para mim?</summary><p>Serve. Os materiais partem do começo e usam a mesma linguagem descomplicada das aulas e dos vídeos.</p></details>
+  </section>
+
+  <section class="final">
+    <svg class="mark"><use href="#pmark"/></svg>
+    <h2>Aprender sozinho ajuda. Aprender com alguém do lado vai mais rápido.</h2>
+    <p>Faça aulas particulares online com o Phillip em português ou com uma das duas professoras da equipe em inglês.</p>
+    <a class="btn" href="#" data-wa data-event="cta_loja_final"><svg><use href="#wa"/></svg> Quero uma aula</a>
+  </section>
+
+  <footer>
+    © 2026 Phillip Almeida · Aulas de Música<br>
+    <a href="bio/">Voltar ao site</a> · dúvidas pelo <a href="#" data-wa data-event="footer_loja">WhatsApp</a>
+  </footer>
+</main>
+
+<script>
+(function(){
+  const CATALOG = [
+    {
+      id: "apostila-200",
+      badge: "Mais vendida",
+      kind: "Apostila",
+      title: "200 Cifras Simplificadas",
+      sub: "Cifras fáceis de louvores e harpa cristã.",
+      bullets: [
+        "200 cifras em versão simplificada",
+        "Louvores e harpa cristã",
+        "Leitura fácil, para quem está começando"
+      ],
+      art: "apostila",
+      imageAlt: "Capa da apostila: 200 Cifras fáceis, louvores e harpa cristã, Prof: Phillip Almeida",
+      url: "https://pay.kiwify.com.br/UeC375q",
+      event: "compra_apostila",
+      cta: "Comprar apostila",
+      price: ""
+    },
+    {
+      id: "ebook-maos",
+      badge: "",
+      kind: "Ebook",
+      title: "Destrave suas Mãos",
+      sub: "Exercícios de coordenação e independência — teclado e piano.",
+      bullets: [
+        "Sequência de exercícios de coordenação",
+        "Independência entre as mãos",
+        "Foco em teclado e piano"
+      ],
+      art: "ebook",
+      imageAlt: "Capa do ebook Destrave suas Mãos, teclado e piano",
+      coverWidth: 230,
+      url: "https://pay.kiwify.com.br/HNkoBtu",
+      event: "compra_ebook",
+      cta: "Comprar ebook",
+      price: ""
+    }
+  ];
+
+  const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+  // Capas desenhadas em HTML/CSS — nítidas em qualquer tamanho.
+  // Para usar uma imagem pronta no futuro, basta voltar a pôr `image` no item.
+  function coverArt(p){
+    if (p.image) return `<img class="cover-img" src="${esc(p.image)}" alt="" loading="eager" decoding="async">`;
+    if (p.art === "apostila") return `
+      <div class="cover-art apostila">
+        <div class="t"><b>200 Cifras</b><span class="lim">fáceis.</span><span class="sm">Louvores e<br>harpa cristã.</span></div>
+        <img class="keys" src="assets/inst/teclado-lime.png" alt="">
+        <span class="prof">Prof: Phillip Almeida</span>
+        <span class="handle">@aulasphillipalmeida</span>
+      </div>`;
+    if (p.art === "ebook") return `
+      <div class="cover-art ebook">
+        <div class="dots"></div>
+        <img class="logo" src="assets/logo-phillip-transp.png" alt="">
+        <div class="tt"><span>DESTRAVE</span><span>SUAS</span><span class="lim">MÃOS</span></div>
+        <div class="sub">Teclado e Piano</div>
+        <div class="piano"></div>
+      </div>`;
+    return "";
+  }
+
+  document.getElementById("catalogo").innerHTML = CATALOG.map(p => `
+    <article class="item" id="${esc(p.id)}">
+      <div class="cover">
+        ${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}
+        <div class="cover-frame" ${p.coverWidth ? `style="width:${Number(p.coverWidth)}px"` : ""} role="img" aria-label="${esc(p.imageAlt)}">${coverArt(p)}</div>
+      </div>
+      <div class="info">
+        <div class="kind">${esc(p.kind)}</div>
+        <h2>${esc(p.title)}</h2>
+        <p class="sub">${esc(p.sub)}</p>
+        <ul class="bullets">${p.bullets.map(b=>`<li>${esc(b)}</li>`).join("")}</ul>
+        <div class="buy">
+          ${p.price ? `<div class="price">${esc(p.price)}<small>pagamento único</small></div>` : ""}
+          <a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener" data-event="${esc(p.event)}">
+            <svg><use href="#cart"/></svg> ${esc(p.cta)}
+          </a>
+          <div class="micro"><b>Compra segura pela Kiwify</b> · acesso imediato por e-mail</div>
+        </div>
+      </div>
+    </article>
+  `).join("");
+
+  // WhatsApp → página de obrigado → conversão → WhatsApp
+  const PHONE = "5533999436638";
+  function thanksLink(origem){
+    const p = new URLSearchParams();
+    if (origem) p.set("origem", origem);
+    new URLSearchParams(location.search).forEach((v,k)=>{ if(/^(gclid|gbraid|wbraid|utm_)/.test(k)) p.set(k,v); });
+    const q = p.toString();
+    return "bio/obrigado.html" + (q ? "?" + q : "");
+  }
+  document.querySelectorAll("[data-wa]").forEach(a=>{
+    a.href = thanksLink(a.dataset.event);
+    a.removeAttribute("target");
+  });
+
+  // âncoras (#apostila-200) — o catálogo é montado por JS, então rola depois do render
+  if (location.hash){
+    const el = document.getElementById(location.hash.slice(1));
+    if (el){ const y = el.getBoundingClientRect().top + window.pageYOffset - 16; window.scrollTo(0, y); }
+  }
+})();
+</script>
+</body>
+</html>
