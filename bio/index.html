@@ -15,15 +15,6 @@
 <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18572439673"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'AW-18572439673');
-</script>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -316,7 +307,7 @@ gtag('config', 'AW-18572439673');
         <div class="kicker">Links rápidos</div>
         <h2>Comece <em>hoje</em> mesmo.</h2>
         <p style="color:var(--muted);margin:-8px 0 24px;max-width:420px">Materiais para praticar sozinho enquanto a sua aula não chega — e todos os canais em um lugar só.</p>
-        <a class="see-all" href="links-rapidos.html?fonte=bio_instagram" data-event="ver_materiais">Ver os materiais <span aria-hidden="true">→</span></a>
+        <a class="see-all" href="bio/links-rapidos.html" data-event="ver_materiais">Ver os materiais <span aria-hidden="true">→</span></a>
       </div>
       <div class="links">
         <a class="link hot" href="#" data-wa data-event="link_aula">
@@ -329,12 +320,12 @@ gtag('config', 'AW-18572439673');
           <span class="tx"><b>Ministração em eventos</b><small>Louvor e pregação para igrejas e congressos</small></span>
           <span class="go">→</span>
         </a>
-        <a class="link" href="links-rapidos.html?fonte=bio_instagram#apostila-200" data-event="apostila_200">
+        <a class="link" href="bio/links-rapidos.html#apostila-200" data-event="apostila_200">
           <span class="ic"><svg><use href="#book"/></svg></span>
           <span class="tx"><b>Apostila 200 Cifras Simplificadas <span class="tag">Mais vendida</span></b><small>Fáceis, louvores e harpa cristã</small></span>
           <span class="go">→</span>
         </a>
-        <a class="link" href="links-rapidos.html?fonte=bio_instagram#ebook-maos" data-event="ebook_maos">
+        <a class="link" href="bio/links-rapidos.html#ebook-maos" data-event="ebook_maos">
           <span class="ic"><svg><use href="#hand"/></svg></span>
           <span class="tx"><b>Ebook: Destrave suas mãos</b><small>Exercícios de coordenação e independência</small></span>
           <span class="go">→</span>
@@ -492,19 +483,11 @@ gtag('config', 'AW-18572439673');
     // repassa gclid/utm do anúncio, se houver
     new URLSearchParams(location.search).forEach((v,k)=>{ if(/^(gclid|gbraid|wbraid|utm_)/.test(k)) p.set(k,v); });
     const q = p.toString();
-    return "obrigado.html" + (q ? "?" + q : "");
+    return "bio/obrigado.html" + (q ? "?" + q : "");
   }
   document.querySelectorAll("[data-wa]").forEach(a=>{
     a.href = thanksLink(a.dataset.inst, a.dataset.event, a.dataset.tipo);
     a.removeAttribute("target");
-  });
-
-  // Conversões Google Ads / GA4 em todos os cliques rastreados
-  document.addEventListener("click", e=>{
-    const a = e.target.closest("[data-event]"); if(!a) return;
-    if (typeof gtag === "function"){
-      gtag("event", a.dataset.event, {country: country || tz});
-    }
   });
 
   // Vídeo da colagem: garante autoplay contínuo (sem som) mesmo com economia de dados
