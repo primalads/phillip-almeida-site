@@ -98,7 +98,6 @@ gtag('config', 'AW-18572439673');
   const PHONE_EVENTOS = "5533999214148";   // 33 99921-4148
   const q = new URLSearchParams(location.search);
   const inst = q.get("inst"), pais = q.get("pais"), tipo = q.get("tipo");
-  const fromBio = q.get("fonte") === "bio_instagram";
   const PHONE = tipo === "eventos" ? PHONE_EVENTOS : PHONE_AULAS;
 
   let msg = "Olá, tudo bem? Gostaria de saber mais sobre as aulas de música";
@@ -106,11 +105,7 @@ gtag('config', 'AW-18572439673');
   if (inst) msg = "Olá, tudo bem? Quero fazer aulas de " + inst.toLowerCase();
   if (pais && tipo !== "eventos") msg += " — moro em " + pais;
   if (tipo !== "eventos") msg += ".";
-  if (fromBio) msg = "Olá, vim pela bio do Instagram.";
   const WA = "https://wa.me/" + PHONE + "?text=" + encodeURIComponent(msg);
-  if (fromBio) {
-    document.querySelectorAll('a[href="index.html"]').forEach(link => { link.href = "bio/"; });
-  }
 
   const go = document.getElementById("go");
   go.href = WA;
@@ -130,7 +125,6 @@ gtag('config', 'AW-18572439673');
       ? source
       : "obrigado";
     window.dataLayer.push({event: "whatsapp_click", cta_position: position});
-    if (fromBio) return;
     const conversion = {
       send_to: "AW-18572439673/attSCIf6ibgdEPngg5hF",
       value: 1.0,
